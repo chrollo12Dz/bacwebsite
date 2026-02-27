@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@theme {
+  --grid-template-columns-26: repeat(26, minmax(0, 1fr));
+}
+
+@layer base {
+  body {
+    @apply font-sans antialiased;
+  }
+}
